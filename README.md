@@ -1,12 +1,10 @@
 
 # TurtleTankFighter 
   **TurtleTankFighter** est un projet en python de fin de deuxième année prépa CSI à l'ISEN Ouest.
-  Il a été réalisé en collaboration avec _Hugo Landais_ et est inspiré du jeu _Roborally_.  
+  Il a été réalisé par _Léonard Savary_ en collaboration avec _Hugo Landais_ et est inspiré du jeu _Roborally_.  
  
 ## Installation
   
-- Vous n'avez qu'à télécharger le projet en zip et l'extraire dans un dossier.
-
 - Vous pouvez également cloner le repo avec  
 ``git clone https://gitea.mrqt.fr/Leonard/A2Game.git``
   
